@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "hunan-dongan-chicken",
+    "cuisine": "湘菜",
+    "name": "东安子鸡",
+    "main": "鸡肉",
+    "method": "炒焖",
+    "tastes": [
+      "酸辣",
+      "鲜香"
+    ],
+    "minutes": 38,
+    "difficulty": "进阶",
+    "aliases": [
+      "东安鸡",
+      "湘式醋炒鸡"
+    ],
+    "ingredients": [
+      {
+        "name": "带骨鸡腿",
+        "amount": 520,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 24,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 4,
+        "unit": "个"
+      },
+      {
+        "name": "花椒",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "大葱",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "香醋",
+        "amount": 32,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 800,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "鸡腿冷水入锅，加一半姜和料酒烧开，撇沫后小火煮至鸡肉定型。捞起切块，留鸡汤150毫升。",
+      "其余姜切丝，干辣椒切段，大葱切斜段。热油炒香姜丝、辣椒和花椒，放鸡块翻炒。",
+      "沿锅边淋入香醋，加鸡汤和盐，中火焖至鸡块中心熟透，最后下葱段翻匀收汁。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat"
+    ],
+    "reference": {
+      "image": "/assets/food/hunan-dongan-chicken.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dong%27an_Chicken_at_Makai_Restaurant%2C_Gulou_%2820220729164348%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dong%27an_Chicken_at_Makai_Restaurant,_Gulou_(20220729164348).jpg",
+      "author": "N509FZ",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示东安子鸡的另一种切配和摆盘。"
+    }
+  },
+  {
+    "id": "hunan-cucumber-eggs",
+    "cuisine": "湘菜",
+    "name": "湘式黄瓜炒蛋",
+    "main": "鸡蛋",
+    "method": "快炒",
+    "tastes": [
+      "咸鲜",
+      "清爽"
+    ],
+    "minutes": 16,
+    "difficulty": "简单",
+    "aliases": [
+      "黄瓜炒鸡蛋",
+      "青瓜炒蛋"
+    ],
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "amount": 260,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 18,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "黄瓜纵切成两半，再切薄片。鸡蛋打一打，加入约四分之一的盐。",
+      "热锅加半量油，把蛋液炒成大块、刚凝固时盛出。",
+      "锅里倒剩余的油，下蒜片和黄瓜片大火翻炒约1分钟。撒盐，倒回鸡蛋，翻匀即可。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "eggs",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/hunan-cucumber-eggs.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hunan_cuisine%2C_Cucumber_fried_with_Eggs.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_Cucumber_fried_with_Eggs.jpg",
+      "author": "Huangdan2060",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "hunan-pan-fried-tofu",
+    "cuisine": "湘菜",
+    "name": "湘式青椒煎豆腐",
+    "main": "豆腐",
+    "method": "煎炒",
+    "tastes": [
+      "咸鲜",
+      "微辣"
+    ],
+    "minutes": 24,
+    "difficulty": "简单",
+    "aliases": [
+      "湘式家常豆腐",
+      "青椒煎豆腐"
+    ],
+    "ingredients": [
+      {
+        "name": "老豆腐",
+        "amount": 360,
+        "unit": "克"
+      },
+      {
+        "name": "青尖椒",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "小葱",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 50,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "豆腐沥干切约1厘米厚的小片，青尖椒切圈，蒜切片，小葱切段。",
+      "锅中倒油，豆腐平铺下锅，中火煎至两面金黄后推到锅边。",
+      "炒香青椒和蒜，把豆腐拨回，加生抽、盐和水焖2分钟。汤汁收浓后撒葱段。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "soy",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/hunan-pan-fried-tofu.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hunan_cuisine%2C_Fried_Tofu%2C_Home_Style.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_Fried_Tofu,_Home_Style.jpg",
+      "author": "Huangdan2060",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "hunan-vinegar-potatoes",
+    "cuisine": "湘菜",
+    "name": "湘式醋溜土豆丝",
+    "main": "土豆",
+    "method": "快炒",
+    "tastes": [
+      "酸香",
+      "微辣"
+    ],
+    "minutes": 18,
+    "difficulty": "简单",
+    "aliases": [
+      "醋溜洋芋丝",
+      "醋炒土豆丝"
+    ],
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": 320,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "米醋",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "土豆削皮切细丝，清水淘洗至水基本清澈，彻底沥干。干辣椒切段，蒜切片。",
+      "起热油炒香干辣椒和蒜片，倒入土豆丝大火翻炒。",
+      "土豆丝炒至断生，加盐，沿锅边淋入米醋，再炒匀十几秒出锅。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/hunan-vinegar-potatoes.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hunan_cuisine%2C_vinegar_potato_wire.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_vinegar_potato_wire.jpg",
+      "author": "Huangdan2060",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "jiangxi-beer-duck",
+    "cuisine": "江西菜",
+    "name": "赣味啤酒鸭",
+    "main": "鸭肉",
+    "method": "烧焖",
+    "tastes": [
+      "酱香",
+      "香辣"
+    ],
+    "minutes": 60,
+    "difficulty": "进阶",
+    "aliases": [
+      "江西啤酒鸭",
+      "啤酒炖鸭"
+    ],
+    "ingredients": [
+      {
+        "name": "鸭腿",
+        "amount": 550,
+        "unit": "克"
+      },
+      {
+        "name": "淡啤酒",
+        "amount": 330,
+        "unit": "毫升"
+      },
+      {
+        "name": "青尖椒",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 22,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 4,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "老抽",
+        "amount": 6,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "鸭腿切块擦干。姜切片，蒜拍松，青尖椒切块，干辣椒掰段。",
+      "热锅加少许油，鸭块皮面朝下煸出油，加入姜、蒜、干辣椒炒香。",
+      "倒入啤酒和两种酱油，煮开后转小火盖焖约35分钟，炖到鸭肉熟透且能轻松扎入。",
+      "开盖加盐和青椒，中火翻匀收汁至青椒熟而不软。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat"
+    ],
+    "reference": {
+      "image": "/assets/food/jiangxi-beer-duck.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Stewed_Duck_in_Beer%2C_Jiangxi_cuisine.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stewed_Duck_in_Beer,_Jiangxi_cuisine.jpg",
+      "author": "Sherbet",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "jiangxi-yam-ribs-soup",
+    "cuisine": "江西菜",
+    "name": "山药排骨瓦罐汤",
+    "main": "排骨",
+    "method": "煮汤",
+    "tastes": [
+      "清润",
+      "咸鲜"
+    ],
+    "minutes": 95,
+    "difficulty": "简单",
+    "aliases": [
+      "赣式山药排骨汤",
+      "南昌瓦罐排骨汤"
+    ],
+    "ingredients": [
+      {
+        "name": "猪小排",
+        "amount": 360,
+        "unit": "克"
+      },
+      {
+        "name": "山药",
+        "amount": 240,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 14,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 1100,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "猪小排冲净，另烧一锅水焯去浮沫，捞起用温水洗净。山药随后去皮切滚刀块。",
+      "排骨、姜片和清水放入砂锅，煮沸撇沫，盖盖留缝小火煨约50分钟。",
+      "加山药续煨25分钟至排骨软烂、山药可轻松扎透，关火前用盐调味。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "soup",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/jiangxi-yam-ribs-soup.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ribs_Soup_with_Yam_at_Ganyuan_Restaurant%2C_Beijing_%2820210402123208%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ribs_Soup_with_Yam_at_Ganyuan_Restaurant,_Beijing_(20210402123208).jpg",
+      "author": "N509FZ",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "jiangxi-nanchang-fried-noodles",
+    "cuisine": "江西菜",
+    "name": "南昌炒米粉",
+    "main": "米粉",
+    "method": "快炒",
+    "tastes": [
+      "鲜辣",
+      "咸鲜"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "江西炒粉",
+      "南昌炒粉"
+    ],
+    "ingredients": [
+      {
+        "name": "泡软的江西米粉",
+        "amount": 420,
+        "unit": "克"
+      },
+      {
+        "name": "猪瘦肉",
+        "amount": 130,
+        "unit": "克"
+      },
+      {
+        "name": "小白菜",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "青尖椒",
+        "amount": 35,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "生抽",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "老抽",
+        "amount": 4,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "泡软的米粉下沸水煮至刚熟，捞出过冷水沥干。瘦肉切丝，小白菜切段，青辣椒切丝。",
+      "大火下油，炒散肉丝，肉丝变色后加入切碎的蒜和椒丝。放小白菜煸至菜叶略软。",
+      "下米粉、生抽、老抽和盐，挑散米粉并大火炒到水汽散开，肉丝熟透后装盘。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples",
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/jiangxi-nanchang-fried-noodles.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Stir-fried_rice_noodles_in_Nanchang_%2820190619175008%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stir-fried_rice_noodles_in_Nanchang_(20190619175008).jpg",
+      "author": "N509FZ",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示南昌炒米粉的另一种配菜搭配。"
+    }
+  },
+  {
+    "id": "jiangxi-white-sugar-cake",
+    "cuisine": "江西菜",
+    "name": "南昌糯米白糖糕",
+    "main": "糯米粉",
+    "method": "炸制",
+    "tastes": [
+      "甘甜",
+      "软糯"
+    ],
+    "minutes": 32,
+    "difficulty": "进阶",
+    "aliases": [
+      "南昌白糖糕",
+      "赣式白糖糕"
+    ],
+    "ingredients": [
+      {
+        "name": "糯米粉",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "温水",
+        "amount": 135,
+        "unit": "毫升"
+      },
+      {
+        "name": "细砂糖",
+        "amount": 35,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": null,
+        "unit": "适量（炸制用）"
+      }
+    ],
+    "steps": [
+      "在糯米粉中逐步加温水，揉至能够成团、捏开时边缘少裂纹，盖住静置5分钟。",
+      "分成8份，搓条后首尾压合成小环。下约155°C的油分批炸，不时轻推防止粘锅。",
+      "炸至浮起且两面浅金黄后捞起沥油。稍放凉，表面尚温热时薄薄裹一层细砂糖。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples"
+    ],
+    "reference": {
+      "image": "/assets/food/jiangxi-white-sugar-cake.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/White_Sugar_Sponge%2C_Jiangxi_cuisine.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:White_Sugar_Sponge,_Jiangxi_cuisine.jpg",
+      "author": "Sherbet",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "note": "照片为成品实拍，已调整尺寸。配方为糯米白糖糕家做版本。"
+    }
+  },
+  {
+    "id": "sichuan-maoxuewang",
+    "cuisine": "四川菜",
+    "name": "川味家常毛血旺",
+    "main": "鸭血",
+    "method": "煮汤",
+    "tastes": [
+      "麻辣",
+      "咸鲜"
+    ],
+    "minutes": 42,
+    "difficulty": "进阶",
+    "aliases": [
+      "毛血旺",
+      "麻辣鸭血煲"
+    ],
+    "ingredients": [
+      {
+        "name": "鸭血",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "熟毛肚",
+        "amount": 140,
+        "unit": "克"
+      },
+      {
+        "name": "午餐肉",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "黄豆芽",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "郫县豆瓣酱",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 8,
+        "unit": "个"
+      },
+      {
+        "name": "花椒",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 24,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 650,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "鸭血和午餐肉切片，毛肚切条。豆芽焯熟沥干放深碗打底，鸭血另锅焯2分钟后捞出。",
+      "热油炒香姜末、蒜末和豆瓣酱，放一半干辣椒、花椒，加水煮开，试味后加盐。",
+      "鸭血和午餐肉入汤煮透，再加入熟毛肚煮热，连料带汤倒在豆芽上。",
+      "另用少量油小火激香余下的花椒和干辣椒，淋到表面即可。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "soup",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/sichuan-maoxuewang.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mao_xue_wang.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mao_xue_wang.jpg",
+      "author": "VenusL",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "sichuan-bobo-chicken",
+    "cuisine": "四川菜",
+    "name": "乐山红油钵钵鸡",
+    "main": "鸡肉",
+    "method": "凉拌",
+    "tastes": [
+      "麻辣",
+      "椒香"
+    ],
+    "minutes": 52,
+    "difficulty": "进阶",
+    "aliases": [
+      "四川钵钵鸡",
+      "冷串串"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡腿肉",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "莲藕",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "土豆",
+        "amount": 120,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 16,
+        "unit": "毫升"
+      },
+      {
+        "name": "辣椒油",
+        "amount": 40,
+        "unit": "毫升"
+      },
+      {
+        "name": "花椒油",
+        "amount": 8,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "熟白芝麻",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "水",
+        "amount": 650,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "鸡腿肉和姜片放入水中煮透，取出鸡肉放凉，鸡汤滤好并彻底放凉。",
+      "莲藕、土豆切薄片分开煮熟，捞起用凉开水降温再沥干。鸡肉切片，和蔬菜分别串好。",
+      "取350毫升凉鸡汤，加盐、生抽、辣椒油、花椒油和糖调成料汁。",
+      "把食材串放进料汁，冷藏浸泡15分钟，吃前撒熟芝麻。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/sichuan-bobo-chicken.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sichuan_cuisine_Bo-bo_chicken.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sichuan_cuisine_Bo-bo_chicken.jpg",
+      "author": "Coolli22",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示钵钵鸡的另一种串料搭配。"
+    }
+  },
+  {
+    "id": "sichuan-water-boiled-beef",
+    "cuisine": "四川菜",
+    "name": "四川水煮牛肉",
+    "main": "牛肉",
+    "method": "水煮",
+    "tastes": [
+      "麻辣",
+      "鲜嫩"
+    ],
+    "minutes": 35,
+    "difficulty": "进阶",
+    "aliases": [
+      "水煮牛肉",
+      "麻辣水煮牛肉"
+    ],
+    "ingredients": [
+      {
+        "name": "牛里脊",
+        "amount": 320,
+        "unit": "克"
+      },
+      {
+        "name": "黄豆芽",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "芹菜",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "郫县豆瓣酱",
+        "amount": 26,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 11,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 13,
+        "unit": "毫升"
+      },
+      {
+        "name": "姜",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 8,
+        "unit": "个"
+      },
+      {
+        "name": "花椒",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 24,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 480,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "牛肉逆纹切薄片，用生抽、淀粉和少量水抓匀。芹菜切段，豆芽洗净。",
+      "一半食用油炒香芹菜和豆芽，熟透后铺在碗底。锅里炒香姜末、蒜末和豆瓣酱，加水烧开。",
+      "把牛肉片分散滑入汤中，等肉片全部熟透，将肉与汤倒入盛蔬菜的碗。",
+      "表面撒辣椒碎、花椒，余油另锅加热后淋入。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/sichuan-water-boiled-beef.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shuizhuniurou.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shuizhuniurou.jpg",
+      "author": "Liu Nan",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "sichuan-brown-sugar-guokui",
+    "cuisine": "四川菜",
+    "name": "四川红糖锅盔",
+    "main": "面粉",
+    "method": "烙制",
+    "tastes": [
+      "焦香",
+      "甜香"
+    ],
+    "minutes": 58,
+    "difficulty": "进阶",
+    "aliases": [
+      "红糖烧饼",
+      "川式红糖锅盔"
+    ],
+    "ingredients": [
+      {
+        "name": "中筋面粉",
+        "amount": 220,
+        "unit": "克"
+      },
+      {
+        "name": "温水",
+        "amount": 125,
+        "unit": "毫升"
+      },
+      {
+        "name": "即发干酵母",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "红糖",
+        "amount": 52,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "取200克面粉与酵母混合，加温水揉匀，盖上醒至面团略鼓。余下面粉和红糖拌匀做馅。",
+      "面团分成4份，擀成中间稍厚的面皮，分别包入糖馅，捏紧再轻擀成圆饼。",
+      "平底锅刷油，小火烙一面约4分钟，翻面再烙至饼皮金黄、饼心熟透。晾一会儿再吃。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples"
+    ],
+    "reference": {
+      "image": "/assets/food/sichuan-brown-sugar-guokui.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Brown_Sugar_Pancake.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Brown_Sugar_Pancake.jpg",
+      "author": "ZhengZhou",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "dongbei-pickled-cabbage-pork",
+    "cuisine": "东北菜",
+    "name": "东北酸菜白肉炖粉条",
+    "main": "猪肉",
+    "method": "炖煮",
+    "tastes": [
+      "酸鲜",
+      "咸香"
+    ],
+    "minutes": 54,
+    "difficulty": "简单",
+    "aliases": [
+      "酸菜白肉粉条",
+      "猪肉酸菜炖粉条",
+      "东北酸菜白肉"
+    ],
+    "ingredients": [
+      {
+        "name": "东北酸白菜",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "猪五花肉",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "红薯粉条",
+        "amount": 85,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 16,
+        "unit": "克"
+      },
+      {
+        "name": "大葱",
+        "amount": 32,
+        "unit": "克"
+      },
+      {
+        "name": "八角",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "水",
+        "amount": 850,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "酸白菜切细丝，尝味后用冷水略冲并挤干。粉条用温水泡软。",
+      "五花肉整块冷水下锅，加葱姜和八角，煮至基本熟后捞起切薄片，撇净锅内浮沫。",
+      "酸菜和肉片放回汤里小火炖20分钟，加粉条煮软熟，最后按酸菜咸度加盐。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/dongbei-pickled-cabbage-pork.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Suan_cai_pork_stew.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Suan_cai_pork_stew.jpg",
+      "author": "Cecikierk",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "dongbei-dalapi",
+    "cuisine": "东北菜",
+    "name": "东北肉丝拌大拉皮",
+    "main": "拉皮",
+    "method": "凉拌",
+    "tastes": [
+      "酸香",
+      "咸鲜"
+    ],
+    "minutes": 30,
+    "difficulty": "简单",
+    "aliases": [
+      "东北大拉皮",
+      "肉丝大拉皮"
+    ],
+    "ingredients": [
+      {
+        "name": "大拉皮",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "猪里脊",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "黄瓜",
+        "amount": 125,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "芝麻酱",
+        "amount": 22,
+        "unit": "克"
+      },
+      {
+        "name": "香醋",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "糖",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "毫升"
+      },
+      {
+        "name": "凉开水",
+        "amount": 30,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "按包装说明处理大拉皮，切宽条过凉开水，沥干。黄瓜、胡萝卜、猪肉分别切细丝。",
+      "炒熟肉丝并盛出。芝麻酱用凉开水一点点澥开，再加蒜末、醋、生抽、盐和糖。",
+      "把蔬菜丝铺到拉皮上，码熟肉丝，食用前浇上拌汁。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples",
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/dongbei-dalapi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dong_bei_da_la_pi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dong_bei_da_la_pi.jpg",
+      "author": "chengzhu",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示东北大拉皮的摆盘，配料可按家用配方调整。"
+    }
+  },
+  {
+    "id": "dongbei-cold-noodles",
+    "cuisine": "东北菜",
+    "name": "东北酸甜冷面",
+    "main": "面条",
+    "method": "煮拌",
+    "tastes": [
+      "酸甜",
+      "清爽"
+    ],
+    "minutes": 32,
+    "difficulty": "简单",
+    "aliases": [
+      "东北冷面",
+      "延边风味冷面"
+    ],
+    "ingredients": [
+      {
+        "name": "干冷面",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "黄瓜",
+        "amount": 110,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "卤牛肉",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "梨",
+        "amount": 85,
+        "unit": "克"
+      },
+      {
+        "name": "辣白菜",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "凉开水",
+        "amount": 600,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 33,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 22,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "凉开水加米醋、白糖、生抽和盐搅匀，冷藏备用。鸡蛋煮熟去壳切半。",
+      "冷面按包装浸泡和煮熟，立刻过凉开水，搓洗表面淀粉后沥干。",
+      "冷面放碗里，加黄瓜丝、梨片、卤牛肉、辣白菜和鸡蛋，浇入冰凉面汤。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples",
+      "meat",
+      "eggs",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/dongbei-cold-noodles.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Dongbei_lengmian_cold_noodles.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dongbei_lengmian_cold_noodles.jpg",
+      "author": "Jpatokal",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示东北冷面的另一种配菜搭配。"
+    }
+  },
+  {
+    "id": "dongbei-sticky-bean-buns",
+    "cuisine": "东北菜",
+    "name": "东北黏豆包",
+    "main": "黄米面",
+    "method": "蒸制",
+    "tastes": [
+      "软糯",
+      "豆香"
+    ],
+    "minutes": 56,
+    "difficulty": "进阶",
+    "aliases": [
+      "东北粘豆包",
+      "黄米豆包"
+    ],
+    "ingredients": [
+      {
+        "name": "大黄米粉",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "糯米粉",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "温水",
+        "amount": 165,
+        "unit": "毫升"
+      },
+      {
+        "name": "即发干酵母",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "红豆沙",
+        "amount": 160,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "大黄米粉、糯米粉和酵母混合，温水逐步倒入，和成不散裂的软面团，盖住醒20分钟。",
+      "面团分成8份。红豆沙搓8个小球，用面团包好并收紧口。",
+      "收口朝下摆在蒸纸上，之间留空。水开后中火蒸18分钟，关火焖2分钟再揭盖。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples"
+    ],
+    "reference": {
+      "image": "/assets/food/dongbei-sticky-bean-buns.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sticky_bean_buns_%281%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sticky_bean_buns_(1).jpg",
+      "author": "Fumikas Sagisavas",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示杂粮黏豆包，配方用黄米面包红豆馅。"
+    }
+  },
+  {
+    "id": "shaanxi-lamb-paomo",
+    "cuisine": "陕西菜",
+    "name": "西安家常羊肉泡馍",
+    "main": "羊肉",
+    "method": "煮汤",
+    "tastes": [
+      "咸鲜",
+      "浓香"
+    ],
+    "minutes": 110,
+    "difficulty": "进阶",
+    "aliases": [
+      "羊肉泡馍",
+      "羊肉煮馍"
+    ],
+    "ingredients": [
+      {
+        "name": "羊腿肉",
+        "amount": 340,
+        "unit": "克"
+      },
+      {
+        "name": "泡馍用白馍",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "粉丝",
+        "amount": 55,
+        "unit": "克"
+      },
+      {
+        "name": "葱",
+        "amount": 32,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 22,
+        "unit": "克"
+      },
+      {
+        "name": "八角",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "香菜",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "水",
+        "amount": 1300,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "羊肉切大块并焯水，换干净的水，和葱姜、八角小火煮约75分钟。肉软后捞出切片，羊汤滤清。",
+      "白馍掰成黄豆大小的碎块，粉丝温水泡软。",
+      "每份取适量热羊汤，加盐、羊肉、馍丁和粉丝煮至馍吸足汤、粉丝熟透，盛出撒香菜。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "staples",
+      "soup"
+    ],
+    "reference": {
+      "image": "/assets/food/shaanxi-lamb-paomo.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Yang_Rou_Pao_Mo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yang_Rou_Pao_Mo.jpg",
+      "author": "Jucember",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "shaanxi-potato-chacha",
+    "cuisine": "陕西菜",
+    "name": "陕北洋芋擦擦",
+    "main": "土豆",
+    "method": "蒸制",
+    "tastes": [
+      "咸香",
+      "软糯"
+    ],
+    "minutes": 35,
+    "difficulty": "简单",
+    "aliases": [
+      "洋芋擦擦",
+      "陕北土豆擦擦"
+    ],
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": 400,
+        "unit": "克"
+      },
+      {
+        "name": "中筋面粉",
+        "amount": 95,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 20,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "土豆去皮擦粗丝，冲一遍去掉表面淀粉，沥水后按少量多次撒面粉并抖散。",
+      "蒸屉铺蒸布，将土豆丝松散摊开。水开上锅，大火蒸约12分钟至断生。",
+      "稍凉后把土豆丝拨散。起锅炒香干椒、蒜和葱，下土豆丝和盐翻匀。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "vegetables",
+      "staples"
+    ],
+    "reference": {
+      "image": "/assets/food/shaanxi-potato-chacha.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Potatoes%21_%E6%B4%8B%E8%8A%8B%E5%8F%89%E5%8F%89_%284588055275%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Potatoes!_%E6%B4%8B%E8%8A%8B%E5%8F%89%E5%8F%89_(4588055275).jpg",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "note": "照片为成品实拍，已调整尺寸。照片展示洋芋擦擦的成品，调味和配色因做法而异。"
+    }
+  },
+  {
+    "id": "shaanxi-xianyang-tofu",
+    "cuisine": "陕西菜",
+    "name": "咸阳烩老豆腐",
+    "main": "豆腐",
+    "method": "烩煮",
+    "tastes": [
+      "咸鲜",
+      "香辣"
+    ],
+    "minutes": 30,
+    "difficulty": "简单",
+    "aliases": [
+      "咸阳烩豆腐",
+      "陕西烩老豆腐"
+    ],
+    "ingredients": [
+      {
+        "name": "老豆腐",
+        "amount": 420,
+        "unit": "克"
+      },
+      {
+        "name": "小白菜",
+        "amount": 120,
+        "unit": "克"
+      },
+      {
+        "name": "大葱",
+        "amount": 24,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 13,
+        "unit": "毫升"
+      },
+      {
+        "name": "陈醋",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 17,
+        "unit": "毫升"
+      },
+      {
+        "name": "清水",
+        "amount": 550,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "豆腐切厚片，小白菜洗净切段，葱蒜切碎，干辣椒切小段。",
+      "热油炒香葱蒜和干辣椒，添水和生抽煮开，下豆腐小火烩约12分钟。",
+      "放入小白菜煮熟，调入盐和陈醋，带少量汤汁盛出。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "soy",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/shaanxi-xianyang-tofu.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%E5%92%B8%E9%98%B3%E7%83%A9%E8%80%81%E8%B1%86%E8%85%90.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%92%B8%E9%98%B3%E7%83%A9%E8%80%81%E8%B1%86%E8%85%90.jpg",
+      "author": "H2v5o68z",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "照片为成品实拍，已调整尺寸。配方为家用版本。"
+    }
+  },
+  {
+    "id": "shaanxi-cured-pork-garlic-stems",
+    "cuisine": "陕西菜",
+    "name": "镇巴腊肉炒蒜薹",
+    "main": "猪肉",
+    "method": "快炒",
+    "tastes": [
+      "烟香",
+      "咸鲜"
+    ],
+    "minutes": 30,
+    "difficulty": "简单",
+    "aliases": [
+      "陕南蒜薹炒腊肉",
+      "蒜薹镇巴腊肉"
+    ],
+    "ingredients": [
+      {
+        "name": "镇巴腊肉",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "蒜薹",
+        "amount": 240,
+        "unit": "克"
+      },
+      {
+        "name": "红椒",
+        "amount": 45,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 6,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 9,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 25,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "腊肉刷洗干净，沸水煮约12分钟后切薄片。蒜薹去老根切段，红椒切丝，姜切片。",
+      "少量油炒香姜片，放腊肉炒至脂肪边透明。",
+      "放蒜薹和红椒大火翻炒，添水继续炒到蒜薹熟透。尝过咸味后再酌加生抽。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/shaanxi-cured-pork-garlic-stems.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Garlic_stalk_with_Zhenba_cured_pork_at_0916%2C_Jinsong_%2820220713111847%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Garlic_stalk_with_Zhenba_cured_pork_at_0916,_Jinsong_(20220713111847).jpg",
+      "author": "N509FZ",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "xinjiang-lamb-skewers",
+    "cuisine": "新疆菜",
+    "name": "新疆孜然烤羊肉串",
+    "main": "羊肉",
+    "method": "烤制",
+    "tastes": [
+      "孜然香",
+      "香辣"
+    ],
+    "minutes": 42,
+    "difficulty": "简单",
+    "aliases": [
+      "新疆烤羊肉串",
+      "新疆羊肉串",
+      "孜然羊肉串"
+    ],
+    "ingredients": [
+      {
+        "name": "羊腿肉",
+        "amount": 380,
+        "unit": "克"
+      },
+      {
+        "name": "羊尾油",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "洋葱",
+        "amount": 90,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "孜然粒",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "辣椒粉",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "羊腿肉、羊尾油切成约2厘米小块，羊腿肉和洋葱丝、盐、食用油拌后腌15分钟。",
+      "用烤签间隔串肉和羊尾油，摆在烤架上，下接烤盘。",
+      "烤箱预热至230°C，中上层烤约12分钟，中途翻面，最后几分钟撒孜然粒和辣椒粉。检查肉块熟透再取出。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat"
+    ],
+    "reference": {
+      "image": "/assets/food/xinjiang-lamb-skewers.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E6%96%B0%E7%96%86%E7%BE%8A%E8%82%89%E4%B8%B2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%96%86%E7%BE%8A%E8%82%89%E4%B8%B2.jpg",
+      "author": "Alpha from Melbourne, Australia",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "note": "照片为成品实拍，已调整尺寸。照片为新疆烤羊肉串，配方使用家用烤箱。"
+    }
+  },
+  {
+    "id": "xinjiang-pumpkin-manta",
+    "cuisine": "新疆菜",
+    "name": "新疆南瓜蒸饺",
+    "main": "南瓜",
+    "method": "蒸制",
+    "tastes": [
+      "清甜",
+      "咸香"
+    ],
+    "minutes": 55,
+    "difficulty": "进阶",
+    "aliases": [
+      "南瓜曼塔",
+      "新疆南瓜包子",
+      "南瓜馅蒸饺"
+    ],
+    "ingredients": [
+      {
+        "name": "中筋面粉",
+        "amount": 230,
+        "unit": "克"
+      },
+      {
+        "name": "温水",
+        "amount": 118,
+        "unit": "毫升"
+      },
+      {
+        "name": "去皮南瓜",
+        "amount": 340,
+        "unit": "克"
+      },
+      {
+        "name": "洋葱",
+        "amount": 90,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "黑胡椒粉",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "面粉和温水揉成偏硬的光滑面团，盖住醒20分钟。南瓜和洋葱切小丁。",
+      "面团分成10份，擀成薄圆皮。包之前再用盐、黑胡椒和一半油拌馅。",
+      "面皮加馅，先捏合对边，再把角往中间捏紧。蒸屉刷剩下的油，水开后大火蒸18分钟。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "staples",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/xinjiang-pumpkin-manta.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kawa_manta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kawa_manta.jpg",
+      "author": "Mizu Basyo",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍展示南瓜馅曼塔，馅料随做法略有不同。"
+    }
+  },
+  {
+    "id": "xinjiang-pilahong",
+    "cuisine": "新疆菜",
+    "name": "新疆皮辣红",
+    "main": "番茄",
+    "method": "凉拌",
+    "tastes": [
+      "酸辣",
+      "爽脆"
+    ],
+    "minutes": 14,
+    "difficulty": "简单",
+    "aliases": [
+      "皮辣红",
+      "新疆凉拌三丝",
+      "番茄洋葱青椒"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "amount": 240,
+        "unit": "克"
+      },
+      {
+        "name": "紫皮洋葱",
+        "amount": 130,
+        "unit": "克"
+      },
+      {
+        "name": "青尖椒",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "米醋",
+        "amount": 13,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "番茄洗净去蒂切薄瓣，青尖椒去蒂切细丝。",
+      "紫洋葱横切细丝，太冲时用凉开水略泡并沥干。",
+      "上桌前把三样菜拌匀，淋米醋，加盐轻轻拌几下。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/xinjiang-pilahong.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pilahong_at_G%C3%BClhan_Restaurant%2C_Beijing_%2820210402163537%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilahong_at_G%C3%BClhan_Restaurant,_Beijing_(20210402163537).jpg",
+      "author": "N509FZ",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  },
+  {
+    "id": "xinjiang-pepper-chicken",
+    "cuisine": "新疆菜",
+    "name": "新疆椒麻鸡",
+    "main": "鸡肉",
+    "method": "凉拌",
+    "tastes": [
+      "椒麻",
+      "鲜香"
+    ],
+    "minutes": 62,
+    "difficulty": "进阶",
+    "aliases": [
+      "新疆凉拌椒麻鸡",
+      "手撕椒麻鸡"
+    ],
+    "ingredients": [
+      {
+        "name": "带骨鸡腿",
+        "amount": 560,
+        "unit": "克"
+      },
+      {
+        "name": "洋葱",
+        "amount": 120,
+        "unit": "克"
+      },
+      {
+        "name": "青尖椒",
+        "amount": 65,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 18,
+        "unit": "克"
+      },
+      {
+        "name": "花椒",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 6,
+        "unit": "个"
+      },
+      {
+        "name": "盐",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 24,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 1000,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "鸡腿和姜片放入水中，烧开后转小火慢煮，待肉全部熟透捞出冷却。留150毫升鸡汤备用。",
+      "花椒和掰开的干辣椒放入温油，小火炸香后滤出。洋葱和尖椒切丝。",
+      "将鸡肉拆骨撕条，加洋葱丝和青椒丝。鸡汤放凉，调盐和椒麻油后浇入，拌匀静置10分钟。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "reference": {
+      "image": "/assets/food/xinjiang-pepper-chicken.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E6%96%B0%E7%96%86%E6%A4%92%E9%BA%BB%E9%B8%A1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%96%86%E6%A4%92%E9%BA%BB%E9%B8%A1.jpg",
+      "author": "HaziiDozen",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。"
+    }
+  }
+]

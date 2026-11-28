@@ -1,0 +1,878 @@
+[
+  {
+    "id": "jiangxi-huangmen-chicken-feet",
+    "name": "黄焖鸡爪",
+    "main": "鸡爪",
+    "method": "焖",
+    "tastes": [
+      "香辣",
+      "酱香"
+    ],
+    "minutes": 65,
+    "difficulty": "简单",
+    "aliases": [
+      "黄焖鸡脚",
+      "黄焖凤爪",
+      "家常黄焖鸡爪"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡爪",
+        "amount": 480,
+        "unit": "克"
+      },
+      {
+        "name": "干香菇",
+        "amount": 20,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 16,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "青椒",
+        "amount": 65,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 22,
+        "unit": "毫升"
+      },
+      {
+        "name": "老抽",
+        "amount": 4,
+        "unit": "毫升"
+      },
+      {
+        "name": "蚝油",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "料酒",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "温水",
+        "amount": 430,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "香菇用配方内一部分温水泡软，切半，泡香菇的水留用。鸡爪剪掉趾尖，斩成两段，加一半姜和料酒冷水下锅，沸后焯3分钟，捞出沥干。",
+      "锅里热油，下蒜、余下姜和干辣椒炒香。加鸡爪翻炒两分钟，淋生抽、老抽、蚝油和剩下料酒，下糖炒匀。",
+      "加香菇、滤去杂质的泡菇水和余下温水，水沸后盖盖小火焖约35分钟，至鸡爪软糯。放切块的青椒，开盖翻炒至青椒熟、汤汁挂在鸡爪上。"
+    ],
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://gz.bendibao.com/meishi/20101122/77045.shtml",
+    "source_name": "广州本地宝·家常黄焖鸡爪",
+    "reference_source": {
+      "page": "https://www.sohu.com/a/639778351_348738",
+      "author": "郑州新闻广播"
+    },
+    "menu_source": {
+      "name": "河南内乡黄焖鸡爪猪尾巴·香山路店",
+      "page": "https://nz.trip.com/restaurant/china/sheqi/detail/nei-xiang-huang-men-ji-zhao-zhu-wei-ba-26950038/"
+    }
+  },
+  {
+    "id": "jiangxi-soybean-braised-chicken-feet",
+    "name": "江西黄豆焖鸡爪",
+    "cuisine": "江西菜",
+    "main": "鸡爪",
+    "method": "焖",
+    "tastes": [
+      "香辣",
+      "鲜香"
+    ],
+    "minutes": 65,
+    "difficulty": "简单",
+    "aliases": [
+      "江西黄豆烧鸡爪",
+      "黄豆烧鸡爪",
+      "黄豆烧鸡脚",
+      "黄豆焖凤爪",
+      "黄豆鸡爪"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡爪",
+        "amount": 450,
+        "unit": "克"
+      },
+      {
+        "name": "熟黄豆",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 16,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "小米椒",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "葱",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "八角",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 22,
+        "unit": "毫升"
+      },
+      {
+        "name": "老抽",
+        "amount": 4,
+        "unit": "毫升"
+      },
+      {
+        "name": "蚝油",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "米酒",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "淡啤酒",
+        "amount": 200,
+        "unit": "毫升"
+      },
+      {
+        "name": "清水",
+        "amount": 250,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 1,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "鸡爪剪去趾尖、切成两段，冷水下锅，加各半量的姜、葱和米酒。水沸后焯3分钟，捞起沥水。熟黄豆用清水冲去原来的浸泡液，沥干。",
+      "锅里烧热油，下余姜、蒜和切开的小米椒和干辣椒炒香。放鸡爪翻炒，倒入生抽、老抽、蚝油、剩下的米酒、啤酒和清水，再放八角。",
+      "煮沸后盖盖，小火焖约35分钟，待鸡爪能轻松扎透后，放熟黄豆再煮10分钟。尝味加盐，开盖略收汁，撒剩余葱花，留些汤汁拌饭。"
+    ],
+    "food_groups": [
+      "meat"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://m.xiachufang.com/recipe/107649587/",
+    "source_name": "下厨房·厨娘-小温",
+    "reference_source": {
+      "page": "https://m.xiachufang.com/recipe/107649587/",
+      "author": "厨娘-小温（下厨房）"
+    },
+    "menu_source": {
+      "name": "山外公江西小炒·广州大源店",
+      "page": "https://tw.openrice.com/zh-cn/guangzhou/r-%E5%B1%B1%E5%A4%96%E5%85%AC%E6%B1%9F%E8%A5%BF%E5%B0%8F%E7%82%92-%E5%A4%AA%E5%92%8C%E9%95%87-%E8%B5%A3%E8%8F%9C-%E6%B1%9F%E8%A5%BF-r10710337"
+    }
+  },
+  {
+    "id": "jiangxi-lianhua-blood-duck",
+    "name": "莲花血鸭",
+    "cuisine": "江西菜",
+    "main": "鸭肉",
+    "method": "炒焖",
+    "tastes": [
+      "鲜辣",
+      "浓香"
+    ],
+    "minutes": 60,
+    "difficulty": "进阶",
+    "aliases": [
+      "萍乡莲花血鸭",
+      "莲花炒血鸭",
+      "江西血鸭"
+    ],
+    "ingredients": [
+      {
+        "name": "带骨麻鸭肉",
+        "amount": 550,
+        "unit": "克"
+      },
+      {
+        "name": "鲜液态鸭血",
+        "amount": 65,
+        "unit": "毫升"
+      },
+      {
+        "name": "青红椒",
+        "amount": 110,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 28,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "糯米酒",
+        "amount": 40,
+        "unit": "毫升"
+      },
+      {
+        "name": "山茶油",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "开水",
+        "amount": 300,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "选用正规销售且全程冷藏的食用鲜液态鸭血。取15毫升糯米酒和少许盐搅入鸭血，放回冷藏。鸭肉斩成小块，椒、姜、蒜切小丁。",
+      "山茶油烧热，放鸭块煸至水汽减少、边缘上色，烹余下的糯米酒和生抽，倒入开水。烧开后盖盖，用中小火焖约25分钟。",
+      "鸭肉熟透后下椒、姜、蒜，开盖翻炒至汤汁只剩薄薄一层。倒入鸭血快速翻匀，再次煮沸并持续翻炒至血汁熟透、均匀挂在鸭块上，尝味补盐。"
+    ],
+    "food_groups": [
+      "meat"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://std.samr.gov.cn/db/search/stdDBDetailed?id=04D2E0A295505071E06397BE0A0A8DA4",
+    "source_name": "江西省地方标准·莲花血鸭烹饪技艺",
+    "reference_source": {
+      "page": "https://ichf.cn/fyms?id=217&lang=hk",
+      "author": "非遗美食·江西莲花血鸭"
+    },
+    "menu_source": {
+      "name": "南昌香格里拉·红咖啡菜单",
+      "page": "https://www.shangri-la.com/-/media/Shangri-La/nanchang_shangrila/dining/restaurants/cafe-hong/240925_SLNC_CafeHong-menu-pdf.pdf"
+    }
+  },
+  {
+    "id": "jiangxi-ningdu-three-cup-chicken",
+    "name": "宁都三杯鸡",
+    "cuisine": "江西菜",
+    "main": "鸡肉",
+    "method": "焖",
+    "tastes": [
+      "酒香",
+      "咸鲜"
+    ],
+    "minutes": 45,
+    "difficulty": "简单",
+    "aliases": [
+      "宁都三杯土鸡",
+      "江西三杯鸡",
+      "赣式三杯鸡"
+    ],
+    "ingredients": [
+      {
+        "name": "带骨宁都黄鸡",
+        "amount": 560,
+        "unit": "克"
+      },
+      {
+        "name": "米酒",
+        "amount": 80,
+        "unit": "毫升"
+      },
+      {
+        "name": "山茶油",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 24,
+        "unit": "毫升"
+      },
+      {
+        "name": "姜",
+        "amount": 15,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "鸡肉斩成约3厘米的小块并擦干，姜切厚片。用小砂锅或厚底锅把山茶油烧热，煸香姜片。",
+      "鸡块入锅炒到表面收紧，倒入米酒和生抽，待锅中沸腾后盖严，小火焖约25分钟，中途翻一次。",
+      "鸡肉熟透后揭盖，翻动鸡块，把锅里的米酒和酱汁收浓到能裹住鸡块。"
+    ],
+    "food_groups": [
+      "meat"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://paper.people.com.cn/hwbwap/html/2023-06/12/content_25995485.htm",
+    "source_name": "人民日报海外版·宁都三杯鸡",
+    "reference_source": {
+      "page": "https://paper.people.com.cn/hwbwap/html/2023-06/12/content_25995485.htm",
+      "author": "钟小春（人民日报海外版）"
+    },
+    "menu_source": {
+      "name": "南昌香格里拉·红咖啡菜单",
+      "page": "https://www.shangri-la.com/-/media/Shangri-La/nanchang_shangrila/dining/restaurants/cafe-hong/240925_SLNC_CafeHong-menu-pdf.pdf"
+    }
+  },
+  {
+    "id": "jiangxi-artemisia-smoked-pork",
+    "name": "藜蒿炒腊肉",
+    "cuisine": "江西菜",
+    "main": "藜蒿",
+    "method": "快炒",
+    "tastes": [
+      "清香",
+      "咸鲜"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "鄱阳湖藜蒿炒腊肉",
+      "南昌藜蒿炒肉"
+    ],
+    "ingredients": [
+      {
+        "name": "藜蒿嫩茎",
+        "amount": 250,
+        "unit": "克"
+      },
+      {
+        "name": "腊肉",
+        "amount": 120,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "菜籽油",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "清水",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 1,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "藜蒿摘掉老茎和大部分叶子，洗净掐成4厘米段。腊肉用沸水煮约10分钟，捞起切薄片。",
+      "热锅放菜籽油，煸炒腊肉到肥肉边缘透亮，放蒜片和掰开的干辣椒炒香。",
+      "转大火，下藜蒿茎翻炒，淋水让茎段受热均匀。藜蒿变亮且断生后尝味，按腊肉咸度少量加盐。"
+    ],
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.thepaper.cn/newsDetail_forward_17330233",
+    "source_name": "澎湃新闻·藜蒿炒农家腊肉",
+    "reference_source": {
+      "page": "https://www.thepaper.cn/newsDetail_forward_17330233",
+      "author": "中国烹饪杂志"
+    },
+    "menu_source": {
+      "name": "南昌香格里拉·红咖啡菜单",
+      "page": "https://www.shangri-la.com/-/media/Shangri-La/nanchang_shangrila/dining/restaurants/cafe-hong/240925_SLNC_CafeHong-menu-pdf.pdf"
+    }
+  },
+  {
+    "id": "jiangxi-mandarin-fish-rice-noodles",
+    "name": "南昌鳜鱼煮粉",
+    "cuisine": "江西菜",
+    "main": "鳜鱼",
+    "method": "煮汤",
+    "tastes": [
+      "香辣",
+      "鲜香"
+    ],
+    "minutes": 40,
+    "difficulty": "进阶",
+    "aliases": [
+      "南昌桂鱼煮粉",
+      "鳜鱼米粉"
+    ],
+    "ingredients": [
+      {
+        "name": "鳜鱼块",
+        "amount": 450,
+        "unit": "克"
+      },
+      {
+        "name": "江西干米粉",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 18,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "小米椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "葱",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "菜籽油",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "开水",
+        "amount": 800,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "米粉按包装煮至还略有硬芯，捞出过凉。鳜鱼块擦干，姜蒜切片，小米椒切圈，葱切段。",
+      "菜籽油加热后放姜片和鱼块，两面煎至浅黄。加蒜片、小米椒、料酒和开水，用中火煮约10分钟，至鱼肉熟透。",
+      "下米粉续煮至软熟，加生抽、盐和葱段调味。用勺分装鱼块和米粉，吃鱼时留意鱼刺。"
+    ],
+    "food_groups": [
+      "seafood",
+      "staples",
+      "soup"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.thepaper.cn/newsDetail_forward_14168112",
+    "source_name": "江西商务·赣菜十大名菜",
+    "reference_source": {
+      "page": "https://www.thepaper.cn/newsDetail_forward_14168112",
+      "author": "江西商务"
+    },
+    "menu_source": {
+      "name": "南昌瓦子角桂鱼煮粉店",
+      "page": "https://jx.ifeng.com/c/8Y53tKQpOTQ"
+    }
+  },
+  {
+    "id": "jiangxi-jinggang-smoked-bamboo-pork",
+    "name": "井冈烟笋炒肉",
+    "cuisine": "江西菜",
+    "main": "烟笋",
+    "method": "快炒",
+    "tastes": [
+      "烟香",
+      "鲜辣"
+    ],
+    "minutes": 35,
+    "difficulty": "简单",
+    "aliases": [
+      "井冈山烟笋炒肉",
+      "井冈烟笋烧肉",
+      "发丝烟笋"
+    ],
+    "ingredients": [
+      {
+        "name": "泡发井冈烟笋",
+        "amount": 220,
+        "unit": "克"
+      },
+      {
+        "name": "猪里脊",
+        "amount": 170,
+        "unit": "克"
+      },
+      {
+        "name": "青尖椒",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "姜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "食用油",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 16,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 9,
+        "unit": "毫升"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "提前按包装说明把烟笋泡软，洗净切细丝，沸水焯3至5分钟后控干。里脊切丝，用料酒、半量生抽和淀粉抓匀。",
+      "锅热下约半量油，把肉丝滑炒到表面变色后盛出。其余的油炒香姜丝、蒜片和干辣椒，倒入烟笋丝大火翻炒。",
+      "青尖椒切丝也放进去，倒回肉丝，淋余下生抽和少量盐，炒到肉丝熟透、椒丝断生。"
+    ],
+    "food_groups": [
+      "meat",
+      "vegetables"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://k.sina.com.cn/article_2001717811_774fca33020014dxx.html",
+    "source_name": "江西省文化和旅游厅·跟着美食游江西",
+    "reference_source": {
+      "page": "https://exp.lnc.edu.cn/suite/portal/res?key=42882517",
+      "author": "广东岭南职业技术学院教学资源"
+    }
+  },
+  {
+    "id": "jiangxi-gannan-stir-fried-fish",
+    "name": "赣南小炒鱼",
+    "cuisine": "江西菜",
+    "main": "草鱼",
+    "method": "煎炒",
+    "tastes": [
+      "醋香",
+      "鲜辣"
+    ],
+    "minutes": 33,
+    "difficulty": "进阶",
+    "aliases": [
+      "赣州小炒鱼",
+      "醋炒草鱼",
+      "赣南炒鱼"
+    ],
+    "ingredients": [
+      {
+        "name": "草鱼中段",
+        "amount": 440,
+        "unit": "克"
+      },
+      {
+        "name": "鲜红椒",
+        "amount": 65,
+        "unit": "克"
+      },
+      {
+        "name": "大葱",
+        "amount": 35,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 16,
+        "unit": "克"
+      },
+      {
+        "name": "米醋",
+        "amount": 23,
+        "unit": "毫升"
+      },
+      {
+        "name": "米酒",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 23,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 60,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "草鱼中段去掉大骨，切成带皮厚块并沥干。红椒切块，大葱切斜段，姜切丝。",
+      "热油中先下鱼块，煎到两面定形后拨到锅边。空处爆香姜丝和红椒，烹入米酒及生抽。",
+      "加清水，小火焖到鱼块熟透。下葱段，沿锅边淋醋，加盐并轻翻收汁。"
+    ],
+    "food_groups": [
+      "seafood"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.ganzhou.gov.cn/gzszf/c100161/201301/de0e59a9255248fc8a0519642f58c25f.shtml",
+    "source_name": "赣州市人民政府·小炒鱼",
+    "reference_source": {
+      "page": "https://www.ganzhou.gov.cn/gzszf/c100161/201301/de0e59a9255248fc8a0519642f58c25f.shtml",
+      "author": "赣州市人民政府网站"
+    },
+    "menu_source": {
+      "name": "小财神·老派赣州菜",
+      "page": "https://www.ganzhou.gov.cn/gzszf/c100161/202303/c04d8e6e727748c5a27e2824ce28a6c0.shtml"
+    }
+  },
+  {
+    "id": "jiangxi-ruijin-beef-soup",
+    "name": "瑞金牛肉汤",
+    "cuisine": "江西菜",
+    "main": "牛肉",
+    "method": "煮汤",
+    "tastes": [
+      "鲜香",
+      "微辣"
+    ],
+    "minutes": 30,
+    "difficulty": "简单",
+    "aliases": [
+      "瑞金红军牛肉汤",
+      "赣南牛肉汤"
+    ],
+    "ingredients": [
+      {
+        "name": "牛里脊",
+        "amount": 260,
+        "unit": "克"
+      },
+      {
+        "name": "红薯淀粉",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 18,
+        "unit": "克"
+      },
+      {
+        "name": "香芹",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "辣椒酱",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 780,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "牛里脊逆纹切薄片，取30毫升清水和红薯淀粉调成浓浆，再和牛肉抓匀。姜切细丝，香芹和小葱切碎。",
+      "把余下清水烧开，放姜丝。牛肉片分批散入，等表层淀粉定形再用勺轻轻拨开，小火煮至牛肉熟透。",
+      "用盐调味，下香芹和葱花，喜欢辣味可加少许辣椒酱。趁热盛到碗里。"
+    ],
+    "food_groups": [
+      "meat",
+      "soup"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.gzswhg.com.cn/whdt_show.aspx?id=3871",
+    "source_name": "赣州市文化馆·瑞金牛肉汤",
+    "reference_source": {
+      "page": "https://www.ganzhou.gov.cn/gzszf/c100148/202310/72d07d94795d42cb9ec32c5d3709e561.shtml",
+      "author": "赣南日报资料图"
+    }
+  },
+  {
+    "id": "jiangxi-black-chicken-crock-soup",
+    "name": "南昌乌鸡瓦罐汤",
+    "cuisine": "江西菜",
+    "main": "乌鸡",
+    "method": "煮汤",
+    "tastes": [
+      "清鲜",
+      "温润"
+    ],
+    "minutes": 105,
+    "difficulty": "简单",
+    "aliases": [
+      "乌鸡瓦罐煨汤",
+      "南昌瓦罐乌鸡汤"
+    ],
+    "ingredients": [
+      {
+        "name": "带骨乌鸡",
+        "amount": 470,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "干香菇",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 1050,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "乌鸡斩块，冷水加热至水沸并撇去浮沫，捞起沥干。香菇用温水泡软，去蒂。姜切片。",
+      "把鸡块、姜片和香菇放入砂锅，加清水烧开，撇去余下浮沫。改小火，盖盖留缝煨约75分钟。",
+      "鸡肉熟透且汤味浓郁后，加入盐，再煮2分钟盛出。"
+    ],
+    "food_groups": [
+      "meat",
+      "soup"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Waguan.Wuji_tang.jpg",
+    "source_name": "Wikimedia Commons·南昌风味餐馆实拍",
+    "reference": {
+      "image": "/assets/food/jiangxi-black-chicken-crock-soup.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Waguan.Wuji_tang.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Waguan.Wuji_tang.jpg",
+      "author": "Popolon",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片为成品实拍，已调整尺寸。实拍为南昌风味餐馆的乌鸡瓦罐汤，配料随做法略有不同。"
+    }
+  }
+]

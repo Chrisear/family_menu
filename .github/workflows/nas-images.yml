@@ -1,0 +1,65 @@
+name: NAS images
+
+on:
+  push:
+    branches: [main]
+    tags: ['nas-v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: family-menu-nas-images
+  cancel-in-progress: false
+
+env:
+  IMAGE_PREFIX: docker.io/chrisear/family-menu
+  PUBLISH: ${{ startsWith(github.ref, 'refs/tags/nas-v') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') }}
+
+jobs:
+  images:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Package program files
+        run: |
+          python3 scripts/prepare_nas.py --output "$RUNNER_TEMP/family-menu.zip"
+          python3 -m zipfile -e "$RUNNER_TEMP/family-menu.zip" "$RUNNER_TEMP/family-menu"
+          cd "$RUNNER_TEMP/family-menu"
+          sha256sum -c --quiet MANIFEST_SHA256.txt
+      - name: Build and check the two services
+        working-directory: ${{ runner.temp }}/family-menu
+        run: |
+          set -Eeuo pipefail
+          export PYTHON_IMAGE=python:3.12.14-slim PIP_INDEX_URL=https://pypi.org/simple NGINX_IMAGE=nginx:alpine
+          export WEB_BIND=127.0.0.1 WEB_PORT=18081
+          trap 'docker compose logs --tail=40 >&2; docker compose down' EXIT
+          docker compose -f compose.registry.yaml config -q
+          docker compose up --build --wait --wait-timeout 120
+          curl -fsS http://127.0.0.1:18081/api/health | python3 -c 'import json,sys; assert json.load(sys.stdin)["status"] == "ok"'
+          curl -fsS http://127.0.0.1:18081/api/session | python3 -c 'import json,sys; data=json.load(sys.stdin); assert data["user"] is None and data["week"]'
+          curl -fsS http://127.0.0.1:18081/ | cmp - web/public/index.html
+          curl -fsS http://127.0.0.1:18081/assets/food/tomato-egg.jpg | cmp - web/public/assets/food/tomato-egg.jpg
+      - uses: docker/setup-qemu-action@v3
+        if: env.PUBLISH == 'true'
+      - uses: docker/setup-buildx-action@v3
+        if: env.PUBLISH == 'true'
+      - uses: docker/login-action@v3
+        if: env.PUBLISH == 'true'
+        with:
+          username: chrisear
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - name: Publish the version and update stable
+        if: env.PUBLISH == 'true'
+        working-directory: ${{ runner.temp }}/family-menu
+        run: |
+          set -Eeuo pipefail
+          version="sha-$GITHUB_SHA"
+          docker buildx build --platform linux/amd64,linux/arm64 --push --tag "$IMAGE_PREFIX-api:$version" --build-arg PYTHON_IMAGE=python:3.12.14-slim --build-arg PIP_INDEX_URL=https://pypi.org/simple -f backend/Containerfile backend
+          docker buildx build --platform linux/amd64,linux/arm64 --push --tag "$IMAGE_PREFIX-web:$version" --build-arg NGINX_IMAGE=nginx:alpine -f web/Containerfile web
+          for service in api web; do
+            docker buildx imagetools create --tag "$IMAGE_PREFIX-$service:stable" "$IMAGE_PREFIX-$service:$version"
+          done

@@ -1,0 +1,32 @@
+services:
+  api:
+    image: ${MENU_IMAGE_PREFIX:-docker.io/chrisear/family-menu}-api:${MENU_IMAGE_TAG:-stable}
+    restart: unless-stopped
+    environment:
+      MENU_HOST: 0.0.0.0
+      MENU_PORT: "8000"
+      MENU_DATA_DIR: /data
+      MENU_HTTPS: ${MENU_HTTPS:-0}
+      TZ: Asia/Shanghai
+    volumes:
+      - ./state:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/health', timeout=3).close()"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  web:
+    image: ${MENU_IMAGE_PREFIX:-docker.io/chrisear/family-menu}-web:${MENU_IMAGE_TAG:-stable}
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${WEB_BIND:-0.0.0.0}:${WEB_PORT:-8081}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

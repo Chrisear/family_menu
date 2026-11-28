@@ -1,0 +1,2655 @@
+[
+  {
+    "id": "tomato-egg",
+    "name": "番茄炒蛋",
+    "main": "番茄",
+    "method": "快炒",
+    "tastes": [
+      "酸甜",
+      "家常"
+    ],
+    "minutes": 15,
+    "difficulty": "简单",
+    "aliases": [
+      "西红柿炒鸡蛋",
+      "番茄鸡蛋"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 3,
+        "unit": "个"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "白糖",
+        "amount": null,
+        "unit": "按口味"
+      }
+    ],
+    "steps": [
+      "番茄切块，鸡蛋加少量盐打散。",
+      "热锅炒鸡蛋至刚凝固，先盛出。",
+      "炒软番茄后倒回鸡蛋，拌匀调味。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://zh.wikibooks.org/wiki/%E9%A3%9F%E8%AD%9C/%E7%95%AA%E8%8C%84%E9%9B%9E%E8%9B%8B",
+    "source_name": "维基教科书",
+    "reference": {
+      "image": "/assets/food/tomato-egg.jpg",
+      "original": "https://images.pexels.com/photos/29529570/pexels-photo-29529570.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "page": "https://www.pexels.com/photo/delicious-chinese-tomato-and-egg-stir-fry-29529570/",
+      "author": "木 灬",
+      "license": "https://www.pexels.com/license/"
+    }
+  },
+  {
+    "id": "tofu-vegetable",
+    "name": "彩椒炒豆腐",
+    "main": "豆腐",
+    "method": "煎炒",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "彩椒豆腐"
+    ],
+    "ingredients": [
+      {
+        "name": "北豆腐",
+        "amount": 250,
+        "unit": "克"
+      },
+      {
+        "name": "彩椒",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "四季豆",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "木耳",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "豆腐沥干切块，煎至两面金黄。",
+      "四季豆切段并彻底煮熟，彩椒和木耳切好备用。",
+      "蒜片和彩椒、木耳炒香，加四季豆、豆腐和生抽快炒。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "reference": {
+      "image": "/assets/food/tofu-vegetable.jpg",
+      "original": "https://images.pexels.com/photos/9213853/pexels-photo-9213853.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "page": "https://www.pexels.com/photo/tofu-stir-fry-on-white-bowl-with-chopsticks-9213853/",
+      "author": "Loren Castillo",
+      "license": "https://www.pexels.com/license/",
+      "note": "照片是彩椒与蔬菜炒豆腐的成品，所用配菜略有不同。"
+    }
+  },
+  {
+    "id": "cucumber",
+    "name": "芝麻拌黄瓜",
+    "main": "黄瓜",
+    "method": "凉拌",
+    "tastes": [
+      "酸甜",
+      "清爽"
+    ],
+    "minutes": 15,
+    "difficulty": "简单",
+    "aliases": [
+      "拍黄瓜",
+      "黄瓜沙拉"
+    ],
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "芝麻",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "小米椒",
+        "amount": null,
+        "unit": "按口味"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "芝麻油",
+        "amount": 5,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "黄瓜洗净拍开切块，撒盐后沥去多余水分。",
+      "用蒜末、米醋、生抽和芝麻油调汁，拌入黄瓜。",
+      "上桌前撒芝麻，喜欢辣味可以加少量小米椒。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "reference": {
+      "image": "/assets/food/cucumber.jpg",
+      "original": "https://images.pexels.com/photos/12077975/pexels-photo-12077975.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "page": "https://www.pexels.com/photo/asian-cucumber-salad-12077975/",
+      "author": "Alex Bayev",
+      "license": "https://www.pexels.com/license/"
+    }
+  },
+  {
+    "id": "dumplings",
+    "name": "白菜猪肉蒸饺",
+    "main": "大白菜",
+    "method": "蒸",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 45,
+    "difficulty": "进阶",
+    "aliases": [
+      "白菜饺子",
+      "蒸饺",
+      "水饺"
+    ],
+    "ingredients": [
+      {
+        "name": "饺子皮",
+        "amount": 20,
+        "unit": "张"
+      },
+      {
+        "name": "猪肉馅",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "大白菜",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "芝麻油",
+        "amount": 5,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "白菜切碎，加一点盐挤去水分。",
+      "猪肉馅加入调味料搅拌，再拌入白菜和葱末，包入饺子皮。",
+      "摆入垫好的蒸笼，水开后蒸至馅料熟透。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "reference": {
+      "image": "/assets/food/dumplings.jpg",
+      "original": "https://images.pexels.com/photos/30910472/pexels-photo-30910472.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "page": "https://www.pexels.com/photo/close-up-of-steamed-dumplings-on-decorative-plate-30910472/",
+      "author": "Valeria Boltneva",
+      "license": "https://www.pexels.com/license/"
+    }
+  },
+  {
+    "id": "kung-pao",
+    "name": "宫保鸡丁",
+    "main": "鸡肉",
+    "method": "爆炒",
+    "tastes": [
+      "微辣",
+      "酸甜"
+    ],
+    "minutes": 35,
+    "difficulty": "进阶",
+    "aliases": [
+      "宫爆鸡丁",
+      "Kung Pao Chicken"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "花生",
+        "amount": 40,
+        "unit": "克"
+      },
+      {
+        "name": "荸荠",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": null,
+        "unit": "按口味"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "芝麻油",
+        "amount": 5,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "料酒",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 8,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "鸡肉切丁，用料酒、生抽和淀粉拌匀。",
+      "爆香葱蒜和干辣椒，倒入鸡丁炒熟。",
+      "加入荸荠和糖醋汁翻炒，最后拌入熟花生。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://en.wikibooks.org/wiki/Cookbook:Kung_Pao_Chicken",
+    "source_name": "维基教科书",
+    "reference": {
+      "image": "/assets/food/kung-pao.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1525872624.jpg",
+      "page": "https://www.themealdb.com/meal/52945",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "mapo",
+    "name": "麻婆豆腐",
+    "main": "豆腐",
+    "method": "红煨",
+    "tastes": [
+      "麻辣",
+      "咸鲜"
+    ],
+    "minutes": 30,
+    "difficulty": "进阶",
+    "aliases": [
+      "麻婆豆腐",
+      "Ma Po Tofu"
+    ],
+    "ingredients": [
+      {
+        "name": "嫩豆腐",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "猪肉馅",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "豆瓣酱",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "花椒",
+        "amount": null,
+        "unit": "按口味"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "豆腐切块，放入微沸的水里焯一下。",
+      "炒熟肉末，加入豆瓣酱和蒜末炒香，再加水和豆腐煨入味。",
+      "薄薄勾芡，出锅撒葱花和花椒粉。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.themealdb.com/meal/52947",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/mapo.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1525874812.jpg",
+      "page": "https://www.themealdb.com/meal/52947",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "egg-drop",
+    "name": "葱花蛋花汤",
+    "main": "鸡蛋",
+    "method": "煮汤",
+    "tastes": [
+      "清淡",
+      "咸鲜"
+    ],
+    "minutes": 12,
+    "difficulty": "简单",
+    "aliases": [
+      "蛋汤",
+      "蛋花汤"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "芝麻油",
+        "amount": null,
+        "unit": "按口味"
+      }
+    ],
+    "steps": [
+      "水烧开后加盐和水淀粉。",
+      "把鸡蛋打散，缓缓绕圈倒入锅里，待蛋花凝固。",
+      "关火撒葱花，按口味加芝麻油。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.themealdb.com/meal/52955",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/egg-drop.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+      "page": "https://www.themealdb.com/meal/52955",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "sweet-pork",
+    "name": "菠萝咕咾肉",
+    "main": "猪肉",
+    "method": "酥炸",
+    "tastes": [
+      "酸甜",
+      "咸鲜"
+    ],
+    "minutes": 45,
+    "difficulty": "进阶",
+    "aliases": [
+      "糖醋猪肉",
+      "咕噜肉"
+    ],
+    "ingredients": [
+      {
+        "name": "猪里脊",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "菠萝",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "彩椒",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "番茄酱",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "白糖",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "米醋",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": null,
+        "unit": "炸制用"
+      }
+    ],
+    "steps": [
+      "猪肉切块，用生抽腌好，裹蛋液和淀粉。",
+      "分批炸到外层金黄且肉块熟透，沥油。",
+      "炒香彩椒和菠萝，加入糖醋汁收浓，快速裹上炸肉。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.themealdb.com/meal/52949",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/sweet-pork.jpg",
+      "original": "https://images.pexels.com/photos/5848495/pexels-photo-5848495.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "page": "https://www.pexels.com/photo/sweet-and-sour-pork-with-wooden-chopsticks-on-white-ceramic-bowl-5848495/",
+      "author": "Polina Tankilevitch",
+      "license": "https://www.pexels.com/license/"
+    }
+  },
+  {
+    "id": "lotus-soup",
+    "name": "莲藕排骨汤",
+    "main": "莲藕",
+    "method": "慢炖",
+    "tastes": [
+      "清淡",
+      "咸鲜"
+    ],
+    "minutes": 95,
+    "difficulty": "简单",
+    "aliases": [
+      "藕汤",
+      "排骨汤"
+    ],
+    "ingredients": [
+      {
+        "name": "莲藕",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "排骨",
+        "amount": 400,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 4,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "排骨冷水下锅焯水，捞出洗净浮沫。",
+      "莲藕去皮切块，与排骨、生姜入锅加清水。",
+      "小火炖至莲藕软糯，最后放盐。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "reference": {
+      "image": "/assets/food/lotus-soup.jpg",
+      "original": "https://cdn.mapofdishes.com/img/china--lotus-root-rib-soup.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:Lotus_Root_Soup.jpg",
+      "author": "Zheng Zhou",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "照片采用 Map of Dishes 发布的裁剪版，转换为 JPEG。"
+    }
+  },
+  {
+    "id": "greens",
+    "name": "蒜蓉小青菜",
+    "main": "青菜",
+    "method": "快炒",
+    "tastes": [
+      "清淡",
+      "咸鲜"
+    ],
+    "minutes": 12,
+    "difficulty": "简单",
+    "aliases": [
+      "炒青菜",
+      "上海青"
+    ],
+    "ingredients": [
+      {
+        "name": "青菜",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "青菜分开洗净并沥水。",
+      "热锅炒香蒜末，先炒菜梗再放菜叶。",
+      "快炒至熟，加盐后趁热上桌。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "reference": {
+      "image": "/assets/food/greens.jpg",
+      "original": "https://images.pexels.com/photos/35648028/pexels-photo-35648028.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "page": "https://www.pexels.com/photo/delicious-stir-fried-bok-choy-with-sesame-35648028/",
+      "author": "Anya Dunes",
+      "license": "https://www.pexels.com/license/",
+      "note": "参考图为撒芝麻的炒青菜。"
+    }
+  },
+  {
+    "id": "radish",
+    "name": "萝卜烧牛腩",
+    "main": "萝卜",
+    "method": "慢炖",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 115,
+    "difficulty": "进阶",
+    "aliases": [
+      "牛腩炖萝卜",
+      "白萝卜牛腩"
+    ],
+    "ingredients": [
+      {
+        "name": "萝卜",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "牛腩",
+        "amount": 400,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": null,
+        "unit": "按口味"
+      }
+    ],
+    "steps": [
+      "牛腩切块焯水，萝卜去皮切块。",
+      "用姜片和生抽略炒牛腩，加水炖至接近软烂。",
+      "放萝卜继续炖至软透，最后调盐。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "reference": {
+      "image": "/assets/food/radish.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Beef_Brisket_%26_White_Radish_in_Broth.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_Brisket_%26_White_Radish_in_Broth.jpg",
+      "author": "Ceeseven",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "参考图为白萝卜牛腩的清汤做法，照片经缩放。"
+    }
+  },
+  {
+    "id": "wonton",
+    "name": "鲜肉小馄饨",
+    "main": "猪肉",
+    "method": "水煮",
+    "tastes": [
+      "清淡",
+      "家常"
+    ],
+    "minutes": 35,
+    "difficulty": "进阶",
+    "aliases": [
+      "云吞",
+      "馄饨"
+    ],
+    "ingredients": [
+      {
+        "name": "馄饨皮",
+        "amount": 24,
+        "unit": "张"
+      },
+      {
+        "name": "猪肉馅",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "生抽",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "生姜",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "芝麻油",
+        "amount": 5,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "猪肉馅拌入姜葱和生抽，搅打至发黏。",
+      "包成小馄饨，沸水下锅煮至馅心熟透。",
+      "加入热汤，撒葱花并调味。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "source": "https://www.themealdb.com/meal/52948",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/wonton.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1525876468.jpg",
+      "page": "https://www.themealdb.com/meal/52948",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "kung-pao-shrimp",
+    "name": "宫保虾仁",
+    "main": "虾仁",
+    "method": "爆炒",
+    "tastes": [
+      "微辣",
+      "酸甜"
+    ],
+    "minutes": 22,
+    "difficulty": "简单",
+    "aliases": [
+      "宫保大虾",
+      "花生虾仁",
+      "Kung Po Prawns"
+    ],
+    "ingredients": [
+      {
+        "name": "虾仁",
+        "amount": 260,
+        "unit": "克"
+      },
+      {
+        "name": "花生",
+        "amount": 30,
+        "unit": "克"
+      },
+      {
+        "name": "彩椒",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 7,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "虾仁擦干，用少量淀粉拌匀。",
+      "爆香葱段和辣椒，加入虾仁和彩椒翻炒至熟。",
+      "倒入糖醋汁收浓，撒熟花生。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52946",
+    "provider_title": "Kung Po Prawns",
+    "source": "https://www.themealdb.com/meal/52946",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/kung-pao-shrimp.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
+      "page": "https://www.themealdb.com/meal/52946",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "sichuan-beef",
+    "name": "川味炒牛肉",
+    "main": "牛肉",
+    "method": "爆炒",
+    "tastes": [
+      "微辣",
+      "咸鲜"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "四川牛肉",
+      "彩椒牛肉",
+      "牛肉丝",
+      "Szechuan Beef"
+    ],
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "amount": 260,
+        "unit": "克"
+      },
+      {
+        "name": "彩椒",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "洋葱",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "豆瓣酱",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "牛肉逆纹切片，加生抽、料酒和淀粉抓匀。",
+      "热锅将牛肉快速炒熟盛出，再炒洋葱和彩椒。",
+      "炒香豆瓣酱，回锅拌匀牛肉。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52950",
+    "provider_title": "Szechuan Beef",
+    "source": "https://www.themealdb.com/meal/52950",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/sichuan-beef.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1529443236.jpg",
+      "page": "https://www.themealdb.com/meal/52950",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "general-tso",
+    "name": "左宗棠鸡",
+    "main": "鸡肉",
+    "method": "煎炒",
+    "tastes": [
+      "酸甜",
+      "微辣"
+    ],
+    "minutes": 35,
+    "difficulty": "进阶",
+    "aliases": [
+      "左宗鸡",
+      "酸甜鸡块",
+      "General Tsos Chicken"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡腿肉",
+        "amount": 320,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 25,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "鸡腿肉切块，薄裹淀粉。",
+      "少量油分批煎至金黄熟透。",
+      "炒香蒜末和干辣椒，加糖醋汁收浓后裹上鸡块。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52951",
+    "provider_title": "General Tsos Chicken",
+    "source": "https://www.themealdb.com/meal/52951",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/general-tso.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "page": "https://www.themealdb.com/meal/52951",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "beef-lo-mein",
+    "name": "牛肉炒面",
+    "main": "牛肉",
+    "method": "快炒",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "牛肉捞面",
+      "炒面",
+      "青菜炒面",
+      "Beef Lo Mein"
+    ],
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "面条",
+        "amount": 240,
+        "unit": "克"
+      },
+      {
+        "name": "青菜",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "蚝油",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "面条煮至稍有嚼劲，沥水。",
+      "牛肉切丝炒熟，加入胡萝卜和青菜。",
+      "倒入面条，沿锅边淋生抽和蚝油，炒匀。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52952",
+    "provider_title": "Beef Lo Mein",
+    "source": "https://www.themealdb.com/meal/52952",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/beef-lo-mein.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+      "page": "https://www.themealdb.com/meal/52952",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "shrimp-chow-fun",
+    "name": "虾仁炒河粉",
+    "main": "虾仁",
+    "method": "快炒",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 20,
+    "difficulty": "简单",
+    "aliases": [
+      "虾仁河粉",
+      "炒粿条",
+      "炒粉",
+      "Shrimp Chow Fun"
+    ],
+    "ingredients": [
+      {
+        "name": "虾仁",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "鲜河粉",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "豆芽",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "老抽",
+        "amount": 5,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "河粉轻轻抖散，虾仁擦干水分。",
+      "热锅炒熟虾仁和豆芽。",
+      "加河粉和酱油沿锅边翻炒，最后加入葱段。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52953",
+    "provider_title": "Shrimp Chow Fun",
+    "source": "https://www.themealdb.com/meal/52953",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/shrimp-chow-fun.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1529445434.jpg",
+      "page": "https://www.themealdb.com/meal/52953",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "hot-sour-soup",
+    "name": "家常酸辣汤",
+    "main": "豆腐",
+    "method": "煮汤",
+    "tastes": [
+      "酸辣",
+      "鲜香"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "酸辣汤",
+      "胡椒汤",
+      "豆腐汤",
+      "Hot and Sour Soup"
+    ],
+    "ingredients": [
+      {
+        "name": "嫩豆腐",
+        "amount": 160,
+        "unit": "克"
+      },
+      {
+        "name": "泡发木耳",
+        "amount": 40,
+        "unit": "克"
+      },
+      {
+        "name": "香菇",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "白胡椒粉",
+        "amount": 1,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "豆腐、木耳和香菇切丝，加入沸水煮熟。",
+      "淋入水淀粉和蛋液。",
+      "关火前加醋、生抽和白胡椒粉调味。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52954",
+    "provider_title": "Hot and Sour Soup",
+    "source": "https://www.themealdb.com/meal/52954",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/hot-sour-soup.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1529445893.jpg",
+      "page": "https://www.themealdb.com/meal/52954",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "chicken-congee",
+    "name": "姜丝鸡粥",
+    "main": "鸡肉",
+    "method": "慢煮",
+    "tastes": [
+      "清淡",
+      "家常"
+    ],
+    "minutes": 50,
+    "difficulty": "简单",
+    "aliases": [
+      "鸡丝粥",
+      "鸡肉粥",
+      "白粥",
+      "Chicken Congee"
+    ],
+    "ingredients": [
+      {
+        "name": "大米",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "鸡腿肉",
+        "amount": 170,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "水",
+        "amount": 1200,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "淘好的米加水烧开，转小火煮至米粒开花。",
+      "鸡腿肉切细丝和姜丝放入粥中，煮至鸡肉熟透。",
+      "加少许盐，撒葱花。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52956",
+    "provider_title": "Chicken Congee",
+    "source": "https://www.themealdb.com/meal/52956",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/chicken-congee.jpg",
+      "original": "https://images.pexels.com/photos/33171278/pexels-photo-33171278.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "page": "https://www.pexels.com/photo/delicious-chicken-rice-porridge-with-eggs-33171278/",
+      "author": "Anya Dunes",
+      "license": "https://www.pexels.com/license/",
+      "note": "图中鸡粥搭配卤蛋，卤蛋是可选配菜。"
+    }
+  },
+  {
+    "id": "chicken-fried-rice",
+    "name": "鸡丁蛋炒饭",
+    "main": "鸡肉",
+    "method": "快炒",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 20,
+    "difficulty": "简单",
+    "aliases": [
+      "鸡肉炒饭",
+      "扬州炒饭",
+      "蛋炒饭",
+      "Chicken Fried Rice"
+    ],
+    "ingredients": [
+      {
+        "name": "熟米饭",
+        "amount": 380,
+        "unit": "克"
+      },
+      {
+        "name": "鸡胸肉",
+        "amount": 160,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "豌豆",
+        "amount": 55,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 55,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "鸡肉和胡萝卜切丁。鸡蛋炒散后盛出。",
+      "炒熟鸡丁、胡萝卜和豌豆，倒入米饭炒松。",
+      "加入鸡蛋、生抽和盐，大火炒匀。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53367",
+    "provider_title": "Chicken Fried Rice",
+    "source": "https://www.themealdb.com/meal/53367",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/chicken-fried-rice.jpg",
+      "original": "https://images.pexels.com/photos/12052350/pexels-photo-12052350.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "page": "https://www.pexels.com/photo/chicken-fried-rice-in-a-bowl-12052350/",
+      "author": "NIKHIL RAUT",
+      "license": "https://www.pexels.com/license/",
+      "note": "参考图用彩椒配色。"
+    }
+  },
+  {
+    "id": "cold-silken-tofu",
+    "name": "芝麻酱油凉拌豆腐",
+    "main": "豆腐",
+    "method": "凉拌",
+    "tastes": [
+      "清爽",
+      "咸鲜"
+    ],
+    "minutes": 12,
+    "difficulty": "简单",
+    "aliases": [
+      "凉拌豆腐",
+      "冷豆腐",
+      "嫩豆腐",
+      "芝麻豆腐",
+      "Silken Tofu with Sesame Soy Sauce"
+    ],
+    "ingredients": [
+      {
+        "name": "即食嫩豆腐",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "生抽",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 8,
+        "unit": "毫升"
+      },
+      {
+        "name": "芝麻油",
+        "amount": 6,
+        "unit": "毫升"
+      },
+      {
+        "name": "熟芝麻",
+        "amount": 5,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "选择包装注明可直接食用的嫩豆腐，沥水后切块。",
+      "将生抽、醋和芝麻油拌成调味汁。",
+      "浇在豆腐上，撒熟芝麻和葱花。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53369",
+    "provider_title": "Silken Tofu with Sesame Soy Sauce",
+    "source": "https://www.themealdb.com/meal/53369",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/cold-silken-tofu.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+      "page": "https://www.themealdb.com/meal/53369",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "sichuan-long-beans",
+    "name": "川味干煸豇豆",
+    "main": "豇豆",
+    "method": "干煸",
+    "tastes": [
+      "咸鲜",
+      "微辣"
+    ],
+    "minutes": 23,
+    "difficulty": "简单",
+    "aliases": [
+      "长豆角",
+      "干煸豆角",
+      "干煸四季豆",
+      "Sichuan Style Stir-Fried Chinese Long Beans"
+    ],
+    "ingredients": [
+      {
+        "name": "豇豆",
+        "amount": 320,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "豇豆切段，先焯煮至熟透并沥干水分。",
+      "热锅把豆角煸到表皮微皱。",
+      "加入蒜末、辣椒和生抽炒匀。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53371",
+    "provider_title": "Sichuan Style Stir-Fried Chinese Long Beans",
+    "source": "https://www.themealdb.com/meal/53371",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/sichuan-long-beans.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+      "page": "https://www.themealdb.com/meal/53371",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php",
+      "note": "参考图为原菜谱的做法，家庭版配料可按下方清单准备。"
+    }
+  },
+  {
+    "id": "sichuan-eggplant",
+    "name": "家常鱼香茄子",
+    "main": "茄子",
+    "method": "煎炒",
+    "tastes": [
+      "酸甜",
+      "微辣"
+    ],
+    "minutes": 30,
+    "difficulty": "简单",
+    "aliases": [
+      "鱼香茄子",
+      "四川茄子",
+      "油淋茄子",
+      "Sichuan Eggplant"
+    ],
+    "ingredients": [
+      {
+        "name": "茄子",
+        "amount": 400,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 3,
+        "unit": "瓣"
+      },
+      {
+        "name": "生姜",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "豆瓣酱",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 20,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "茄子切条，用少量油煎软。",
+      "炒香姜蒜和豆瓣酱。",
+      "倒入茄子、生抽、醋和糖，稍煮后薄芡收汁。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53374",
+    "provider_title": "Sichuan Eggplant",
+    "source": "https://www.themealdb.com/meal/53374",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/sichuan-eggplant.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1oz4nb1765687990.jpg",
+      "page": "https://www.themealdb.com/meal/53374",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "shrimp-snow-peas",
+    "name": "荷兰豆炒虾仁",
+    "main": "虾仁",
+    "method": "快炒",
+    "tastes": [
+      "清淡",
+      "咸鲜"
+    ],
+    "minutes": 17,
+    "difficulty": "简单",
+    "aliases": [
+      "虾仁炒荷兰豆",
+      "豌豆荚炒虾",
+      "Shrimp With Snow Peas"
+    ],
+    "ingredients": [
+      {
+        "name": "虾仁",
+        "amount": 220,
+        "unit": "克"
+      },
+      {
+        "name": "荷兰豆",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "料酒",
+        "amount": 8,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "摘掉荷兰豆老筋，焯至断生。",
+      "虾仁加料酒和淀粉稍腌，下锅与姜片一同炒熟。",
+      "加荷兰豆和盐快炒出锅。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53375",
+    "provider_title": "Shrimp With Snow Peas",
+    "source": "https://www.themealdb.com/meal/53375",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/shrimp-snow-peas.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+      "page": "https://www.themealdb.com/meal/53375",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "napa-dried-shrimp",
+    "name": "虾米炒大白菜",
+    "main": "大白菜",
+    "method": "快炒",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 22,
+    "difficulty": "简单",
+    "aliases": [
+      "海米白菜",
+      "虾皮白菜",
+      "虾米白菜",
+      "Napa Cabbage with Dried Shrimp"
+    ],
+    "ingredients": [
+      {
+        "name": "大白菜",
+        "amount": 450,
+        "unit": "克"
+      },
+      {
+        "name": "干虾米",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "生抽",
+        "amount": 8,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "水",
+        "amount": 40,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "干虾米泡软沥干，白菜把梗和叶分切。",
+      "炒香蒜末和虾米，先下菜梗再下菜叶。",
+      "少量加水焖熟，淋少量生抽。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53377",
+    "provider_title": "Napa Cabbage with Dried Shrimp",
+    "source": "https://www.themealdb.com/meal/53377",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/napa-dried-shrimp.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+      "page": "https://www.themealdb.com/meal/53377",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "karaage",
+    "name": "日式唐扬鸡块",
+    "main": "鸡肉",
+    "method": "炸",
+    "tastes": [
+      "咸鲜",
+      "酥香"
+    ],
+    "minutes": 40,
+    "difficulty": "进阶",
+    "aliases": [
+      "日式炸鸡",
+      "唐扬",
+      "鸡腿肉",
+      "Chicken Karaage"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡腿肉",
+        "amount": 330,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "料酒",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "土豆淀粉",
+        "amount": 45,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": null,
+        "unit": "适量炸制用"
+      },
+      {
+        "name": "柠檬",
+        "amount": null,
+        "unit": "半个"
+      }
+    ],
+    "steps": [
+      "鸡腿切块，加生抽、姜末和料酒腌约二十分钟。",
+      "沥掉多余腌汁，裹上土豆淀粉。",
+      "分批下锅炸至外皮酥脆、鸡块熟透，挤少量柠檬汁。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52831",
+    "provider_title": "Chicken Karaage",
+    "source": "https://www.themealdb.com/meal/52831",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/karaage.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg",
+      "page": "https://www.themealdb.com/meal/52831",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php",
+      "note": "参考图为原菜谱的做法，家庭版配料可按下方清单准备。"
+    }
+  },
+  {
+    "id": "teriyaki-salmon",
+    "name": "蜂蜜照烧三文鱼",
+    "main": "三文鱼",
+    "method": "香煎",
+    "tastes": [
+      "甜咸",
+      "咸鲜"
+    ],
+    "minutes": 22,
+    "difficulty": "简单",
+    "aliases": [
+      "照烧鲑鱼",
+      "煎三文鱼",
+      "蜂蜜三文鱼",
+      "Honey Teriyaki Salmon"
+    ],
+    "ingredients": [
+      {
+        "name": "三文鱼",
+        "amount": 280,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 20,
+        "unit": "毫升"
+      },
+      {
+        "name": "蜂蜜",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "生姜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "米醋",
+        "amount": 8,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "三文鱼擦干，用中火先煎带皮的一面。",
+      "翻面煎熟，倒去多余油脂。",
+      "加入蜂蜜、生抽、醋和姜汁，转小火略收汁。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52773",
+    "provider_title": "Honey Teriyaki Salmon",
+    "source": "https://www.themealdb.com/meal/52773",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/teriyaki-salmon.jpg",
+      "original": "https://images.pexels.com/photos/33673809/pexels-photo-33673809.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "page": "https://www.pexels.com/photo/delicious-salmon-dinner-with-rice-and-potatoes-33673809/",
+      "author": "pedro furtado",
+      "license": "https://www.pexels.com/license/",
+      "note": "参考图为挂汁三文鱼的摆盘，图中酱汁和配菜与家庭照烧版不同。"
+    }
+  },
+  {
+    "id": "yaki-udon",
+    "name": "日式炒乌冬",
+    "main": "乌冬面",
+    "method": "快炒",
+    "tastes": [
+      "咸鲜",
+      "家常"
+    ],
+    "minutes": 20,
+    "difficulty": "简单",
+    "aliases": [
+      "炒乌冬面",
+      "蔬菜乌冬",
+      "Yaki Udon"
+    ],
+    "ingredients": [
+      {
+        "name": "乌冬面",
+        "amount": 360,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "卷心菜",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "香菇",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 2,
+        "unit": "根"
+      },
+      {
+        "name": "生抽",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "芝麻油",
+        "amount": 5,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "乌冬面快速焯散并沥水。",
+      "把胡萝卜、卷心菜和香菇切细，热锅炒熟。",
+      "加入面和生抽翻炒，关火拌入芝麻油。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52871",
+    "provider_title": "Yaki Udon",
+    "source": "https://www.themealdb.com/meal/52871",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/yaki-udon.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg",
+      "page": "https://www.themealdb.com/meal/52871",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php",
+      "note": "参考图为原菜谱的做法，家庭版配料可按下方清单准备。"
+    }
+  },
+  {
+    "id": "vietnamese-pork-noodles",
+    "name": "越南烤猪肉米粉",
+    "main": "猪肉",
+    "method": "烤",
+    "tastes": [
+      "酸甜",
+      "清爽"
+    ],
+    "minutes": 45,
+    "difficulty": "进阶",
+    "aliases": [
+      "越南烤肉米线",
+      "越南凉米粉",
+      "烤肉米粉",
+      "Vietnamese Grilled Pork (bun-thit-nuong)"
+    ],
+    "ingredients": [
+      {
+        "name": "猪梅花肉",
+        "amount": 260,
+        "unit": "克"
+      },
+      {
+        "name": "米粉",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "黄瓜",
+        "amount": 1,
+        "unit": "根"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "鱼露",
+        "amount": 18,
+        "unit": "毫升"
+      },
+      {
+        "name": "米醋",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "猪肉切片，用一半鱼露、蒜末和糖略腌，烤至熟透。",
+      "煮熟米粉，黄瓜与胡萝卜切丝。",
+      "用剩余鱼露和米醋调汁，拌米粉并放上烤肉。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52828",
+    "provider_title": "Vietnamese Grilled Pork (bun-thit-nuong)",
+    "source": "https://www.themealdb.com/meal/52828",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/vietnamese-pork-noodles.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/qqwypw1504642429.jpg",
+      "page": "https://www.themealdb.com/meal/52828",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "massaman-beef",
+    "name": "马萨曼土豆炖牛肉",
+    "main": "牛肉",
+    "method": "慢炖",
+    "tastes": [
+      "咖喱",
+      "咸鲜"
+    ],
+    "minutes": 85,
+    "difficulty": "进阶",
+    "aliases": [
+      "马萨曼咖喱",
+      "咖喱牛肉",
+      "土豆炖牛肉",
+      "Massaman Beef curry"
+    ],
+    "ingredients": [
+      {
+        "name": "牛腩",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "土豆",
+        "amount": 280,
+        "unit": "克"
+      },
+      {
+        "name": "椰浆",
+        "amount": 240,
+        "unit": "毫升"
+      },
+      {
+        "name": "马萨曼咖喱酱",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "洋葱",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "花生",
+        "amount": 25,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "鱼露",
+        "amount": 10,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "牛腩切块焯水，洋葱切片翻炒。",
+      "炒香咖喱酱，加入牛腩和椰浆炖至接近软烂。",
+      "加土豆炖熟，以鱼露调味，撒熟花生。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52827",
+    "provider_title": "Massaman Beef curry",
+    "source": "https://www.themealdb.com/meal/52827",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/massaman-beef.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg",
+      "page": "https://www.themealdb.com/meal/52827",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "thai-green-curry",
+    "name": "泰式青咖喱鸡",
+    "main": "鸡肉",
+    "method": "炖煮",
+    "tastes": [
+      "咖喱",
+      "微辣"
+    ],
+    "minutes": 35,
+    "difficulty": "简单",
+    "aliases": [
+      "泰式绿咖喱鸡",
+      "绿咖喱",
+      "椰浆鸡",
+      "Thai Green Curry"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡腿肉",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "茄子",
+        "amount": 180,
+        "unit": "克"
+      },
+      {
+        "name": "青咖喱酱",
+        "amount": 20,
+        "unit": "克"
+      },
+      {
+        "name": "椰浆",
+        "amount": 250,
+        "unit": "毫升"
+      },
+      {
+        "name": "罗勒",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "鱼露",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "鸡肉和茄子切块，先用少量油炒香咖喱酱。",
+      "倒入椰浆、鸡肉和茄子炖熟。",
+      "用鱼露调味，关火加入罗勒叶。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52814",
+    "provider_title": "Thai Green Curry",
+    "source": "https://www.themealdb.com/meal/52814",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/thai-green-curry.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
+      "page": "https://www.themealdb.com/meal/52814",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "thai-steamed-fish",
+    "name": "泰式青柠蒸鱼",
+    "main": "鲈鱼",
+    "method": "清蒸",
+    "tastes": [
+      "酸辣",
+      "清爽"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "泰式蒸鱼",
+      "青柠鱼",
+      "鲈鱼",
+      "清蒸鱼",
+      "Thai-style steamed fish"
+    ],
+    "ingredients": [
+      {
+        "name": "鲈鱼",
+        "amount": 1,
+        "unit": "条"
+      },
+      {
+        "name": "青柠",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "大蒜",
+        "amount": 4,
+        "unit": "瓣"
+      },
+      {
+        "name": "小米椒",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "鱼露",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "白糖",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "香菜",
+        "amount": 10,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "把清理好的鱼放入蒸锅，蒸至肉熟且易分开。",
+      "青柠榨汁，配鱼露、糖、蒜末和辣椒调汁。",
+      "倒去部分蒸鱼汤，浇上青柠汁并撒香菜。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53202",
+    "provider_title": "Thai-style steamed fish",
+    "source": "https://www.themealdb.com/meal/53202",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/thai-steamed-fish.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/yx8j1i1763484612.jpg",
+      "page": "https://www.themealdb.com/meal/53202",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php",
+      "note": "参考图为原菜谱的做法，家庭版配料可按下方清单准备。"
+    }
+  },
+  {
+    "id": "thai-pumpkin",
+    "name": "椰香南瓜汤",
+    "main": "南瓜",
+    "method": "煮汤",
+    "tastes": [
+      "椰香",
+      "微辣"
+    ],
+    "minutes": 40,
+    "difficulty": "简单",
+    "aliases": [
+      "泰式南瓜汤",
+      "南瓜浓汤",
+      "椰浆南瓜",
+      "Thai pumpkin soup"
+    ],
+    "ingredients": [
+      {
+        "name": "南瓜",
+        "amount": 450,
+        "unit": "克"
+      },
+      {
+        "name": "椰浆",
+        "amount": 180,
+        "unit": "毫升"
+      },
+      {
+        "name": "洋葱",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "红咖喱酱",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "水",
+        "amount": 500,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "南瓜去皮切块，炒香洋葱和咖喱酱。",
+      "加水和南瓜煮软，放凉稍许后打成泥。",
+      "加椰浆再次煮热，按口味调盐。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "53210",
+    "provider_title": "Thai pumpkin soup",
+    "source": "https://www.themealdb.com/meal/53210",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/thai-pumpkin.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/1brbso1763585098.jpg",
+      "page": "https://www.themealdb.com/meal/53210",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "indian-eggplant",
+    "name": "印度香料烤茄泥",
+    "main": "茄子",
+    "method": "烤拌",
+    "tastes": [
+      "香料",
+      "微辣"
+    ],
+    "minutes": 45,
+    "difficulty": "进阶",
+    "aliases": [
+      "茄子泥",
+      "印度烤茄子",
+      "茄泥",
+      "Baingan Bharta"
+    ],
+    "ingredients": [
+      {
+        "name": "茄子",
+        "amount": 420,
+        "unit": "克"
+      },
+      {
+        "name": "番茄",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "洋葱",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "孜然",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "辣椒粉",
+        "amount": 1,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 15,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "将整茄子烤软，剥皮压碎。",
+      "炒香洋葱、大蒜和香料，加入番茄炒软。",
+      "加入茄泥继续煮几分钟，收至浓稠。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52807",
+    "provider_title": "Baingan Bharta",
+    "source": "https://www.themealdb.com/meal/52807",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/indian-eggplant.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/urtpqw1487341253.jpg",
+      "page": "https://www.themealdb.com/meal/52807",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "chickpea-pepper-wrap",
+    "name": "彩椒鹰嘴豆卷饼",
+    "main": "鹰嘴豆",
+    "method": "煎炒",
+    "tastes": [
+      "咸鲜",
+      "清爽"
+    ],
+    "minutes": 25,
+    "difficulty": "简单",
+    "aliases": [
+      "墨西哥卷饼",
+      "鹰嘴豆",
+      "彩椒卷饼",
+      "Chickpea Fajitas"
+    ],
+    "ingredients": [
+      {
+        "name": "熟鹰嘴豆",
+        "amount": 240,
+        "unit": "克"
+      },
+      {
+        "name": "彩椒",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "洋葱",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "面饼",
+        "amount": 4,
+        "unit": "张"
+      },
+      {
+        "name": "青柠",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "孜然",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "彩椒和洋葱切丝，和鹰嘴豆一起炒热。",
+      "撒孜然、盐并挤少量青柠汁。",
+      "加热面饼后把馅料卷起。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52870",
+    "provider_title": "Chickpea Fajitas",
+    "source": "https://www.themealdb.com/meal/52870",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/chickpea-pepper-wrap.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/tvtxpq1511464705.jpg",
+      "page": "https://www.themealdb.com/meal/52870",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  },
+  {
+    "id": "dal-fry",
+    "name": "印度香料炖豆",
+    "main": "扁豆",
+    "method": "炖煮",
+    "tastes": [
+      "香料",
+      "咸鲜"
+    ],
+    "minutes": 45,
+    "difficulty": "简单",
+    "aliases": [
+      "扁豆咖喱",
+      "达尔豆",
+      "黄扁豆",
+      "豆汤",
+      "Dal fry"
+    ],
+    "ingredients": [
+      {
+        "name": "黄扁豆",
+        "amount": 160,
+        "unit": "克"
+      },
+      {
+        "name": "番茄",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "洋葱",
+        "amount": 80,
+        "unit": "克"
+      },
+      {
+        "name": "大蒜",
+        "amount": 2,
+        "unit": "瓣"
+      },
+      {
+        "name": "姜黄粉",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "孜然",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "毫升"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "水",
+        "amount": 650,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "扁豆洗净，加水和姜黄煮到软烂。",
+      "用油炒香洋葱、蒜末、番茄和孜然。",
+      "加入煮豆搅拌至浓稠，以盐调味。"
+    ],
+    "servings": 2,
+    "complete": true,
+    "provider_id": "52785",
+    "provider_title": "Dal fry",
+    "source": "https://www.themealdb.com/meal/52785",
+    "source_name": "TheMealDB",
+    "reference": {
+      "image": "/assets/food/dal-fry.jpg",
+      "original": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg",
+      "page": "https://www.themealdb.com/meal/52785",
+      "author": "TheMealDB 社区",
+      "license": "https://www.themealdb.com/terms_of_use.php"
+    }
+  }
+]

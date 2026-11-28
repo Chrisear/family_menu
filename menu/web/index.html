@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf7f0">
+  <title>家里吃什么</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" data-page="today"><span aria-hidden="true">食</span>家里吃什么</button>
+      <nav id="nav" aria-label="主导航" hidden>
+        <button data-page="today">今日推荐</button>
+        <button data-page="search">找菜</button>
+        <button data-page="week">本周想吃</button>
+        <button data-page="plan">周末安排</button>
+        <button data-page="memories">实做相册</button>
+      </nav>
+      <div id="member" class="member"></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><p class="empty">正在打开家庭菜单…</p></main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="icon close" data-action="close" aria-label="关闭">×</button>
+    <div id="dialog-body"></div>
+  </dialog>
+  <p id="toast" role="status" aria-live="polite"></p>
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>

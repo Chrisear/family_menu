@@ -1,0 +1,6 @@
+{
+  "name": "family-menu-local",
+  "private": true,
+  "scripts": {"test:ipad": "node tests/ipad.cjs"},
+  "devDependencies": {"playwright": "1.59.1"}
+}

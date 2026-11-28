@@ -1,0 +1,10 @@
+.venv/
+.local/
+.local-preview*.log
+__pycache__/
+node_modules/
+exports/
+.env
+state/
+local-access.json
+menu.sqlite3*
